@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.egg-info/
+.venv/
+dist/
+build/
+layer-store/
+*.sft.jsonl
+.pytest_cache/
+prompts/
+.DS_Store
