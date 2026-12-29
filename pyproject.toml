@@ -21,5 +21,9 @@ dev = ["pytest>=8"]
 [project.scripts]
 layer = "learning_layer.cli:main"
 
+[project.urls]
+Homepage = "https://github.com/dattgoswami/learning-layer"
+Issues = "https://github.com/dattgoswami/learning-layer/issues"
+
 [tool.setuptools.packages.find]
 include = ["learning_layer*"]
