@@ -21,14 +21,14 @@ Zero runtime dependencies — everything is Python standard library, including R
 ## 60-second demo
 
 ```bash
-git clone https://github.com/dattgoswami/learning-layer && cd learning-layer
-python3 -m learning_layer init        # store + signing key + frozen suites + genesis policy
-python3 -m learning_layer run --cycles 4
-python3 -m learning_layer verify
-python3 -m learning_layer report
+pip install learning-layer            # or put `uvx --from learning-layer` before each command
+layer init                            # store + signing key + frozen suites + genesis policy
+layer run --cycles 4
+layer verify
+layer report
 ```
 
-(Or `pip install -e .` in a venv and use the `layer` command.)
+(From a checkout, `python3 -m learning_layer` is the same command with nothing installed.)
 
 What you will see — a full roguelike run against a frozen 12-task eval suite:
 
@@ -51,7 +51,7 @@ It is **not evidence that a real model improves**. That claim requires a real ha
 
 ```bash
 export ANTHROPIC_API_KEY=...        # or `ant auth login`
-pip install -e '.[claude]'
+pip install 'learning-layer[claude]'
 layer run --agent claude --cycles 4 --k 3 --fresh-baseline --new-lineage
 ```
 
@@ -151,4 +151,4 @@ Early, version 0.1.0. The full loop is tested with the simulated agent. The Clau
 
 ## License
 
-[MIT](LICENSE)
+[MIT](https://github.com/dattgoswami/learning-layer/blob/main/LICENSE)
